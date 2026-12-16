@@ -219,6 +219,21 @@
       "kind": "launcher",
       "id": "solstice",
       "path": "packages/launchers/solstice"
-    }
+    },
+    {
+      "kind": "launcher",
+      "id": "glass-tv",
+      "repo": "BaNaNs1/glass-tv",
+      "tag": "v1.0.0",
+      "downloadUrl": "https://github.com/BaNaNs1/glass-tv/releases/download/v1.0.0/glass-tv-launcher.zip",
+      "sha256": "054ca621a2d112a852918450c171010812320c425920fd7c0c755264fe21550c",
+      "author": "Martin",
+      "license": "MIT",
+      "version": "1.0.0",
+      "name": { "en": "Glass TV" },
+      "description": { "en": "A frosted Liquid Glass home screen with a floating dock that catches light as you move across your apps, inputs, and channels. Group similar apps together, adjust Home Assistant lights from Control Center, or let Scenic Mode fade everything softly into 11 bundled wallpapers." },
+      "previewUrl": "https://raw.githubusercontent.com/BaNaNs1/glass-tv/refs/heads/main/preview.jpg",
+      "size": 42410569
+    }  
   ]
 }
